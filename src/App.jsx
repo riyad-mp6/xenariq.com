@@ -17,6 +17,7 @@ import ContentMarketing from './pages/ContentMarketing';
 import SEOCROService from './pages/SEOCROService';
 import EmailMarketingService from './pages/EmailMarketingService';
 import BrandIdentityService from './pages/BrandIdentityService';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 // Add page imports here
 
 const AuthenticatedApp = () => {
@@ -72,6 +73,7 @@ function App() {
           <AuthenticatedApp />
         </Router>
         <Toaster />
+        <SpeedInsights />
       </QueryClientProvider>
     </AuthProvider>
   )
